@@ -2,8 +2,8 @@ from fastapi import FastAPI
 from typing import Optional
 
 app = FastAPI(
-    title = "FastAPI 예제"
-    description =  "간단한 FastAPI 서버 예제입니다."
+    title = "FastAPI 예제",
+    description =  "간단한 FastAPI 서버 예제입니다.",
     version = "1.0.0"
 )
 
